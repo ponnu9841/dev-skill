@@ -14,8 +14,8 @@ import {
   selectGraphOverviewError,
   selectGraphOverviewStatus,
   selectTopTechnologies,
-} from "@/features/graph/redux/graph-selectors";
-import { fetchGraphOverview } from "@/features/graph/redux/graph-thunks";
+} from "@/store/features/graph/graph-selectors";
+import { fetchGraphOverview } from "@/store/features/graph/graph-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 export function GraphOverviewPanel() {

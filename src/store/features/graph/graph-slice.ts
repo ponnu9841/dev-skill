@@ -4,7 +4,7 @@ import {
   fetchGraphOverview,
   fetchNeighborhood,
   searchGraphNodes,
-} from "@/features/graph/redux/graph-thunks";
+} from "@/store/features/graph/graph-thunks";
 import type {
   GraphNeighborhood,
   GraphOverview,

@@ -7,8 +7,8 @@ import { Button } from "@/components/ui/button";
 import {
   selectGraphSearchResults,
   selectGraphSearchStatus,
-} from "@/features/graph/redux/graph-selectors";
-import { searchGraphNodes } from "@/features/graph/redux/graph-thunks";
+} from "@/store/features/graph/graph-selectors";
+import { searchGraphNodes } from "@/store/features/graph/graph-thunks";
 import { nodeStyle } from "@/features/graph/utils/graph-theme";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { cn } from "@/lib/utils";

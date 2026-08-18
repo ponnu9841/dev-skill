@@ -5,7 +5,7 @@ import {
   fetchProjectDomains,
   fetchProjects,
   fetchRelatedProjects,
-} from "@/features/projects/redux/project-thunks";
+} from "@/store/features/projects/project-thunks";
 import type {
   ProjectDetail,
   ProjectDomain,

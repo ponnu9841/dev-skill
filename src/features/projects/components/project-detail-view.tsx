@@ -19,12 +19,12 @@ import {
   selectProjectProfile,
   selectProjectTeam,
   selectProjectTechnologies,
-} from "@/features/projects/redux/project-selectors";
-import { detailCleared } from "@/features/projects/redux/project-slice";
+} from "@/store/features/projects/project-selectors";
+import { detailCleared } from "@/store/features/projects/project-slice";
 import {
   fetchProjectDetail,
   fetchRelatedProjects,
-} from "@/features/projects/redux/project-thunks";
+} from "@/store/features/projects/project-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 function tenure(fromYear: number, toYear: number | null) {

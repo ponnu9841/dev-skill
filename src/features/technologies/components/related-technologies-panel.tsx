@@ -20,8 +20,8 @@ import {
   selectDeclaredRelations,
   selectRelatedError,
   selectRelatedStatus,
-} from "@/features/technologies/redux/technology-selectors";
-import { fetchRelatedTechnologies } from "@/features/technologies/redux/technology-thunks";
+} from "@/store/features/technologies/technology-selectors";
+import { fetchRelatedTechnologies } from "@/store/features/technologies/technology-thunks";
 import type { DeclaredRelation } from "@/features/technologies/types/technology-types";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 

@@ -4,7 +4,7 @@ import {
   fetchRelatedTechnologies,
   fetchTechnologies,
   fetchTechnologyDetail,
-} from "@/features/technologies/redux/technology-thunks";
+} from "@/store/features/technologies/technology-thunks";
 import type {
   RelatedTechnologies,
   TechnologyDetail,

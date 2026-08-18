@@ -1,9 +1,9 @@
 import { configureStore } from "@reduxjs/toolkit";
 
-import developerReducer from "@/features/developers/redux/developer-slice";
-import graphReducer from "@/features/graph/redux/graph-slice";
-import projectReducer from "@/features/projects/redux/project-slice";
-import technologyReducer from "@/features/technologies/redux/technology-slice";
+import developerReducer from "@/store/features/developers/developer-slice";
+import graphReducer from "@/store/features/graph/graph-slice";
+import projectReducer from "@/store/features/projects/project-slice";
+import technologyReducer from "@/store/features/technologies/technology-slice";
 
 /**
  * A factory rather than a module-level singleton: a shared store instance would

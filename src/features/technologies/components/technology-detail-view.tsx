@@ -20,12 +20,12 @@ import {
   selectTechnologyDetailStatus,
   selectTechnologyProfile,
   selectTechnologyProjects,
-} from "@/features/technologies/redux/technology-selectors";
-import { detailCleared } from "@/features/technologies/redux/technology-slice";
+} from "@/store/features/technologies/technology-selectors";
+import { detailCleared } from "@/store/features/technologies/technology-slice";
 import {
   fetchRelatedTechnologies,
   fetchTechnologyDetail,
-} from "@/features/technologies/redux/technology-thunks";
+} from "@/store/features/technologies/technology-thunks";
 import { categoryLabel } from "@/features/technologies/types/technology-types";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 

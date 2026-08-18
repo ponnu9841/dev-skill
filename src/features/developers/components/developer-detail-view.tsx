@@ -24,13 +24,13 @@ import {
   selectDeveloperProfile,
   selectDeveloperProjects,
   selectSkillsByCategory,
-} from "@/features/developers/redux/developer-selectors";
-import { detailCleared } from "@/features/developers/redux/developer-slice";
+} from "@/store/features/developers/developer-selectors";
+import { detailCleared } from "@/store/features/developers/developer-slice";
 import {
   fetchDeveloperDetail,
   fetchRecommendedSkills,
   fetchSimilarDevelopers,
-} from "@/features/developers/redux/developer-thunks";
+} from "@/store/features/developers/developer-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 function ProfileSkeleton() {

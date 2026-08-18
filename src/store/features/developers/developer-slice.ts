@@ -5,7 +5,7 @@ import {
   fetchDevelopers,
   fetchRecommendedSkills,
   fetchSimilarDevelopers,
-} from "@/features/developers/redux/developer-thunks";
+} from "@/store/features/developers/developer-thunks";
 import type {
   DeveloperDetail,
   DeveloperMatch,

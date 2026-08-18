@@ -397,7 +397,8 @@ flowchart TD
 
 ### Redux
 
-State is feature-owned — `features/*/redux/{slice,thunks,selectors}` — with a single
+State is feature-scoped and lives under `store/features/*/{slice,thunks,selectors}` —
+separated per feature, never grouped by technical role — with a single
 async shape reused everywhere:
 
 ```ts
@@ -428,11 +429,17 @@ src/
 │   └── shared/                 PageHeader · AsyncBoundary · Loading/Empty/ErrorState
 │                               SearchInput · StatCard · PersonAvatar · SkipLink
 ├── features/
-│   ├── developers/             components · redux · queries · server · types · utils
+│   ├── developers/             components · queries · server · types · utils
 │   ├── technologies/           (same shape)
 │   ├── projects/               (same shape)
 │   └── graph/                  (same shape)
-├── store/                      index.ts · hooks.ts · store-provider.tsx
+├── store/
+│   ├── index.ts  hooks.ts  store-provider.tsx
+│   └── features/               one folder per feature, each owning its own
+│       ├── developers/         developer-slice · developer-thunks · developer-selectors
+│       ├── technologies/       technology-slice · technology-thunks · technology-selectors
+│       ├── projects/           project-slice · project-thunks · project-selectors
+│       └── graph/              graph-slice · graph-thunks · graph-selectors
 ├── lib/
 │   ├── db/                     neo4j.ts (driver singleton) · read.ts · map helpers
 │   ├── env/                    server-env.ts (lazy, server-only)
@@ -442,7 +449,9 @@ src/
     └── smoke-test.ts
 ```
 
-Features never import each other's Redux. Cross-feature navigation is links, not shared
+Redux is grouped under `store/` so the whole state tree is discoverable in one place,
+while each feature still owns a separate slice, thunk and selector file — the grouping
+is by feature, not by technical role. Features never import each other's Redux. Cross-feature navigation is links, not shared
 state — a developer's skill badge links to `/technologies/[id]` rather than dispatching
 into the technologies slice. `PersonAvatar` sits in `components/shared/` only because
 three separate features render it and it takes plain strings, not a `Developer`.

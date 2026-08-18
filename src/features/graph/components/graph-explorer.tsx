@@ -23,13 +23,13 @@ import {
   selectNodeCountsByLabel,
   selectSelectedNode,
   selectSelectedNodeId,
-} from "@/features/graph/redux/graph-selectors";
+} from "@/store/features/graph/graph-selectors";
 import {
   depthChanged,
   focusChanged,
   nodeSelected,
-} from "@/features/graph/redux/graph-slice";
-import { fetchNeighborhood } from "@/features/graph/redux/graph-thunks";
+} from "@/store/features/graph/graph-slice";
+import { fetchNeighborhood } from "@/store/features/graph/graph-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 /**

@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         inter.variable,
       )}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col" suppressHydrationWarning>
         {/* Rendered here rather than around <html> so the shell stays as shallow
             a client boundary as possible. */}
         <StoreProvider>

@@ -13,9 +13,9 @@ import {
   selectDevelopers,
   selectDevelopersError,
   selectDevelopersStatus,
-} from "@/features/developers/redux/developer-selectors";
-import { listQueryChanged } from "@/features/developers/redux/developer-slice";
-import { fetchDevelopers } from "@/features/developers/redux/developer-thunks";
+} from "@/store/features/developers/developer-selectors";
+import { listQueryChanged } from "@/store/features/developers/developer-slice";
+import { fetchDevelopers } from "@/store/features/developers/developer-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 function DeveloperCardSkeleton() {

@@ -23,8 +23,8 @@ import {
   selectRecommendedSkills,
   selectRecommendedSkillsError,
   selectRecommendedSkillsStatus,
-} from "@/features/developers/redux/developer-selectors";
-import { fetchRecommendedSkills } from "@/features/developers/redux/developer-thunks";
+} from "@/store/features/developers/developer-selectors";
+import { fetchRecommendedSkills } from "@/store/features/developers/developer-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 export function RecommendedSkillsPanel({

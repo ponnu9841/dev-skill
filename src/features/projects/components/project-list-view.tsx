@@ -16,15 +16,15 @@ import {
   selectProjects,
   selectProjectsError,
   selectProjectsStatus,
-} from "@/features/projects/redux/project-selectors";
+} from "@/store/features/projects/project-selectors";
 import {
   listDomainChanged,
   listQueryChanged,
-} from "@/features/projects/redux/project-slice";
+} from "@/store/features/projects/project-slice";
 import {
   fetchProjectDomains,
   fetchProjects,
-} from "@/features/projects/redux/project-thunks";
+} from "@/store/features/projects/project-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 export function ProjectListView() {

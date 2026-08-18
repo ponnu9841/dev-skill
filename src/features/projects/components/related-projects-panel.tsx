@@ -19,8 +19,8 @@ import {
   selectRelatedProjects,
   selectRelatedProjectsError,
   selectRelatedProjectsStatus,
-} from "@/features/projects/redux/project-selectors";
-import { fetchRelatedProjects } from "@/features/projects/redux/project-thunks";
+} from "@/store/features/projects/project-selectors";
+import { fetchRelatedProjects } from "@/store/features/projects/project-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 export function RelatedProjectsPanel({ projectId }: { projectId: string }) {

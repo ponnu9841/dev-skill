@@ -20,8 +20,8 @@ import {
   selectSimilarDevelopers,
   selectSimilarError,
   selectSimilarStatus,
-} from "@/features/developers/redux/developer-selectors";
-import { fetchSimilarDevelopers } from "@/features/developers/redux/developer-thunks";
+} from "@/store/features/developers/developer-selectors";
+import { fetchSimilarDevelopers } from "@/store/features/developers/developer-thunks";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
 export function SimilarDevelopersPanel({ developerId }: { developerId: string }) {
